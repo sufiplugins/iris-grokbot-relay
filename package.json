@@ -1,0 +1,17 @@
+{
+  "name": "iris-grokbot-relay",
+  "version": "0.1.0",
+  "description": "Lets IRIS (Even G2 glasses) talk to your own Grok Bot: an OpenAI-style chat endpoint in front of it.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env relay.mjs",
+    "mock": "GROKBOT_MOCK=1 node --env-file-if-exists=.env relay.mjs",
+    "test": "node --test test/relay.test.mjs"
+  },
+  "dependencies": {
+    "@cursor/bdk": "0.2.18"
+  }
+}
